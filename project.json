@@ -1,0 +1,191 @@
+{
+    "projectName": "Web Security Visual Learning",
+    "description": "An educational microsite focused on core web security concepts: XSS, CSRF, CSP, and CORS. The site introduces concepts visually, explains attack flows step-by-step, and prepares learners for future interactive simulations. Interactive labs are marked as 'Coming Soon', while learning maps, diagrams, and exercises are fully laid out.",
+    "status": "interactive-experience-coming-soon",
+    "creativeFreedom": {
+      "design": "FULL",
+      "guidelines": [
+        "Choose your own color palette, typography, and layout",
+        "Design should feel secure, technical, and modern",
+        "Use diagrams, flow visuals, and illustrations where helpful",
+        "Avoid overwhelming text blocks; prefer visual explanations",
+        "Dark/light mode support is encouraged but style is your choice"
+      ]
+    },
+    "techStack": {
+      "framework": "React",
+      "bundler": "Vite",
+      "styling": "TailwindCSS or CSS Modules (your choice)",
+      "routing": "react-router-dom",
+      "theme": {
+        "supportsDarkMode": true,
+        "persistPreference": "localStorage"
+      }
+    },
+    "siteGoals": [
+      "Explain common web security vulnerabilities clearly",
+      "Visualize attack and defense flows",
+      "Build strong intuition for browser security boundaries",
+      "Prepare learners for hands-on security labs (coming soon)"
+    ],
+    "pages": {
+      "home": {
+        "path": "/",
+        "requiredElements": [
+          "clear title and purpose",
+          "overview of XSS, CSRF, CSP, CORS",
+          "visual learning roadmap",
+          "notice that interactive labs are coming soon"
+        ],
+        "hero": {
+          "title": "Web Security — Learn How the Web Gets Attacked (and Defended)",
+          "subtitle": "Understand XSS, CSRF, CSP, and CORS through visuals, flows, and guided exercises."
+        }
+      },
+      "learningMap": {
+        "path": "/roadmap",
+        "description": "A visual roadmap showing how different web security concepts connect, from browser trust model to real-world attacks and defenses."
+      },
+      "topics": [
+        {
+          "name": "Browser Security Model",
+          "path": "/browser-security",
+          "covers": [
+            "Same-Origin Policy",
+            "cookies, storage, and origin boundaries",
+            "trusted vs untrusted input"
+          ]
+        },
+        {
+          "name": "Cross-Site Scripting (XSS)",
+          "path": "/xss",
+          "covers": [
+            "Reflected XSS",
+            "Stored XSS",
+            "DOM-based XSS",
+            "input vs output encoding",
+            "real-world attack flow"
+          ],
+          "visuals": [
+            "request → response injection flow",
+            "DOM mutation diagram",
+            "script execution timeline"
+          ]
+        },
+        {
+          "name": "Cross-Site Request Forgery (CSRF)",
+          "path": "/csrf",
+          "covers": [
+            "how cookies are automatically sent",
+            "forged requests",
+            "CSRF tokens",
+            "SameSite cookies"
+          ],
+          "visuals": [
+            "attacker site → victim browser → target site flow",
+            "cookie attachment diagram"
+          ]
+        },
+        {
+          "name": "Content Security Policy (CSP)",
+          "path": "/csp",
+          "covers": [
+            "script-src, style-src, img-src",
+            "inline script blocking",
+            "nonce and hash-based CSP"
+          ],
+          "visuals": [
+            "resource loading decision tree",
+            "blocked vs allowed scripts diagram"
+          ]
+        },
+        {
+          "name": "Cross-Origin Resource Sharing (CORS)",
+          "path": "/cors",
+          "covers": [
+            "same-origin vs cross-origin requests",
+            "simple vs preflight requests",
+            "Access-Control-Allow-* headers"
+          ],
+          "visuals": [
+            "preflight OPTIONS request flow",
+            "browser enforcement boundary"
+          ]
+        }
+      ],
+      "exercises": {
+        "path": "/exercises",
+        "type": "conceptual-and-visual",
+        "examples": [
+          "Identify the vulnerability in a request/response flow",
+          "Predict whether a browser will allow or block a request",
+          "Match attack type to correct mitigation"
+        ],
+        "note": "Hands-on exploit labs will be added later"
+      },
+      "comingSoon": {
+        "path": "/interactive",
+        "content": [
+          "Interactive attack simulations",
+          "Live vulnerable app playground",
+          "Defensive configuration challenges"
+        ]
+      },
+      "about": {
+        "path": "/about",
+        "content": [
+          "educational purpose",
+          "responsible security learning disclaimer",
+          "open-source intent"
+        ]
+      }
+    },
+    "visualElements": {
+      "mustInclude": [
+        "attack flow diagrams",
+        "browser decision timelines",
+        "request/response sequence visualizations",
+        "before/after security comparisons"
+      ],
+      "optional": [
+        "animated arrows",
+        "highlighted trust boundaries",
+        "step-by-step overlays"
+      ]
+    },
+    "components": {
+      "Navbar": ["links", "themeToggle"],
+      "TopicCard": ["title", "summary", "statusBadge"],
+      "FlowDiagram": ["nodes", "edges", "stepControl"],
+      "SecurityBadge": ["riskLevel"],
+      "ComingSoonBanner": ["message"]
+    },
+    "accessibility": {
+      "keyboardNavigation": true,
+      "ariaLabels": true,
+      "prefersReducedMotion": true
+    },
+    "contentTone": {
+      "style": "clear, technical, beginner-friendly",
+      "avoid": [
+        "fear-based language",
+        "real exploit instructions",
+        "production attack guidance"
+      ]
+    },
+    "deliverables": {
+      "fullyWorkingFrontend": true,
+      "learningMapComplete": true,
+      "topicPagesComplete": true,
+      "interactiveModulesPlaceholder": true,
+      "readme": {
+        "mustInclude": [
+          "project overview",
+          "learning goals",
+          "future roadmap"
+        ]
+      }
+    },
+    "finalInstruction": "Focus on clarity, visuals, and conceptual understanding. This site is educational, not an exploitation tool. Build strong foundations now so interactive labs can be added later without redesigning the site."
+  }
+  
