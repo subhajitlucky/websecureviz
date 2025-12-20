@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="title">
+  <title id="title">Web Security</title>
+  <defs>
+    <linearGradient id="g" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4" />
+      <stop offset="1" stop-color="#0369a1" />
+    </linearGradient>
+  </defs>
+  <!-- shield -->
+  <path fill="url(#g)" d="M32 4l18 6v12c0 14-10 26-18 30-8-4-18-16-18-30V10z"/>
+  <!-- lock hole -->
+  <rect x="24" y="26" width="16" height="12" rx="2" fill="#fff"/>
+  <rect x="29" y="29" width="6" height="5" rx="1" fill="#0369a1"/>
+  <circle cx="32" cy="32" r="1" fill="#fff"/>
+</svg>
