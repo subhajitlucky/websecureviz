@@ -1,191 +1,254 @@
 {
-    "projectName": "Web Security Visual Learning",
-    "description": "An educational microsite focused on core web security concepts: XSS, CSRF, CSP, and CORS. The site introduces concepts visually, explains attack flows step-by-step, and prepares learners for future interactive simulations. Interactive labs are marked as 'Coming Soon', while learning maps, diagrams, and exercises are fully laid out.",
-    "status": "interactive-experience-coming-soon",
-    "creativeFreedom": {
-      "design": "FULL",
-      "guidelines": [
-        "Choose your own color palette, typography, and layout",
-        "Design should feel secure, technical, and modern",
-        "Use diagrams, flow visuals, and illustrations where helpful",
-        "Avoid overwhelming text blocks; prefer visual explanations",
-        "Dark/light mode support is encouraged but style is your choice"
-      ]
+  "projectName": "Web Security Visual Learning",
+  "description": "A complete, tutorial-first educational microsite focused on core web security concepts: XSS, CSRF, CSP, and CORS. The site teaches newcomers through a guided learning path where each topic includes a definition, examples, syntax, and mandatory visual explanations. The experience is fully frontend-only, visually premium, and conceptually complete, using simulations and visual flows instead of real exploits.",
+  "status": "complete-educational-experience",
+  "creativeFreedom": {
+    "design": "FULL",
+    "guidelines": [
+      "Choose any color palette, typography, layout, and visual style",
+      "Design should feel modern, premium, and technically trustworthy",
+      "Use animations, diagrams, timelines, and interactions freely",
+      "Prioritize clarity and intuition over decorative complexity",
+      "Dark/light mode is optional and up to design choice"
+    ]
+  },
+  "constraints": {
+    "frontendOnly": true,
+    "noBackend": true,
+    "noAuthentication": true,
+    "noRealExploitExecution": true,
+    "progressStorage": "localStorage only"
+  },
+  "techStack": {
+    "framework": "React",
+    "bundler": "Vite",
+    "ui": "shadcn/ui or equivalent",
+    "styling": "TailwindCSS or CSS-in-JS (designer choice)",
+    "routing": "react-router-dom",
+    "animation": "any modern animation approach",
+    "stateManagement": "local state or lightweight store",
+    "theme": {
+      "supportsDarkMode": true,
+      "persistPreference": "localStorage"
+    }
+  },
+  "siteGoals": [
+    "Make web security concepts intuitive for beginners",
+    "Explain how browser security boundaries work",
+    "Visualize attacks and defenses without real exploitation",
+    "Provide a clear, guided learning path with visual mastery"
+  ],
+  "learningPath": {
+    "description": "A recommended step-by-step learning path. Progress is tracked locally for user guidance, but navigation remains flexible and non-blocking.",
+    "progressBehavior": {
+      "recommendedOrder": true,
+      "softProgressTracking": true,
+      "noHardLocks": true
     },
-    "techStack": {
-      "framework": "React",
-      "bundler": "Vite",
-      "styling": "TailwindCSS or CSS Modules (your choice)",
-      "routing": "react-router-dom",
-      "theme": {
-        "supportsDarkMode": true,
-        "persistPreference": "localStorage"
-      }
-    },
-    "siteGoals": [
-      "Explain common web security vulnerabilities clearly",
-      "Visualize attack and defense flows",
-      "Build strong intuition for browser security boundaries",
-      "Prepare learners for hands-on security labs (coming soon)"
-    ],
-    "pages": {
-      "home": {
-        "path": "/",
-        "requiredElements": [
-          "clear title and purpose",
-          "overview of XSS, CSRF, CSP, CORS",
-          "visual learning roadmap",
-          "notice that interactive labs are coming soon"
-        ],
-        "hero": {
-          "title": "Web Security — Learn How the Web Gets Attacked (and Defended)",
-          "subtitle": "Understand XSS, CSRF, CSP, and CORS through visuals, flows, and guided exercises."
-        }
+    "steps": [
+      {
+        "step": 1,
+        "title": "Browser Security Foundations",
+        "path": "/browser-security",
+        "masteryGoal": "Understand Same-Origin Policy, cookies, storage boundaries, and trust models",
+        "estimatedTime": "15–20 minutes"
       },
-      "learningMap": {
-        "path": "/roadmap",
-        "description": "A visual roadmap showing how different web security concepts connect, from browser trust model to real-world attacks and defenses."
+      {
+        "step": 2,
+        "title": "Cross-Origin Resource Sharing (CORS)",
+        "path": "/cors",
+        "masteryGoal": "Predict browser behavior for cross-origin requests",
+        "estimatedTime": "20–25 minutes"
       },
-      "topics": [
-        {
-          "name": "Browser Security Model",
-          "path": "/browser-security",
-          "covers": [
-            "Same-Origin Policy",
-            "cookies, storage, and origin boundaries",
-            "trusted vs untrusted input"
-          ]
-        },
-        {
-          "name": "Cross-Site Scripting (XSS)",
-          "path": "/xss",
-          "covers": [
-            "Reflected XSS",
-            "Stored XSS",
-            "DOM-based XSS",
-            "input vs output encoding",
-            "real-world attack flow"
-          ],
-          "visuals": [
-            "request → response injection flow",
-            "DOM mutation diagram",
-            "script execution timeline"
-          ]
-        },
-        {
-          "name": "Cross-Site Request Forgery (CSRF)",
-          "path": "/csrf",
-          "covers": [
-            "how cookies are automatically sent",
-            "forged requests",
-            "CSRF tokens",
-            "SameSite cookies"
-          ],
-          "visuals": [
-            "attacker site → victim browser → target site flow",
-            "cookie attachment diagram"
-          ]
-        },
-        {
-          "name": "Content Security Policy (CSP)",
-          "path": "/csp",
-          "covers": [
-            "script-src, style-src, img-src",
-            "inline script blocking",
-            "nonce and hash-based CSP"
-          ],
-          "visuals": [
-            "resource loading decision tree",
-            "blocked vs allowed scripts diagram"
-          ]
-        },
-        {
-          "name": "Cross-Origin Resource Sharing (CORS)",
-          "path": "/cors",
-          "covers": [
-            "same-origin vs cross-origin requests",
-            "simple vs preflight requests",
-            "Access-Control-Allow-* headers"
-          ],
-          "visuals": [
-            "preflight OPTIONS request flow",
-            "browser enforcement boundary"
-          ]
-        }
-      ],
-      "exercises": {
+      {
+        "step": 3,
+        "title": "Cross-Site Scripting (XSS)",
+        "path": "/xss",
+        "masteryGoal": "Identify and prevent reflected, stored, and DOM-based XSS",
+        "estimatedTime": "25–30 minutes"
+      },
+      {
+        "step": 4,
+        "title": "Cross-Site Request Forgery (CSRF)",
+        "path": "/csrf",
+        "masteryGoal": "Understand cookie-based authentication risks and CSRF defenses",
+        "estimatedTime": "20–25 minutes"
+      },
+      {
+        "step": 5,
+        "title": "Content Security Policy (CSP)",
+        "path": "/csp",
+        "masteryGoal": "Write CSP policies that mitigate XSS and injection risks",
+        "estimatedTime": "20–25 minutes"
+      },
+      {
+        "step": 6,
+        "title": "Conceptual Exercises",
         "path": "/exercises",
-        "type": "conceptual-and-visual",
-        "examples": [
-          "Identify the vulnerability in a request/response flow",
-          "Predict whether a browser will allow or block a request",
-          "Match attack type to correct mitigation"
+        "masteryGoal": "Apply concepts to analyze request/response security flows",
+        "estimatedTime": "30–40 minutes"
+      },
+      {
+        "step": 7,
+        "title": "Security Flow Simulations",
+        "path": "/simulations",
+        "masteryGoal": "Visually simulate attacks and defenses in a safe, conceptual environment",
+        "estimatedTime": "30+ minutes"
+      }
+    ]
+  },
+  "pages": {
+    "home": {
+      "path": "/",
+      "requiredElements": [
+        "clear explanation of web security purpose",
+        "overview of XSS, CSRF, CSP, and CORS",
+        "visual learning path with step indicators",
+        "progress overview (local only)",
+        "call-to-action to start learning"
+      ]
+    },
+    "topics": [
+      {
+        "name": "Browser Security Model",
+        "path": "/browser-security",
+        "stepNumber": 1,
+        "covers": [
+          "Same-Origin Policy",
+          "cookies and storage scope",
+          "trusted vs untrusted input"
         ],
-        "note": "Hands-on exploit labs will be added later"
-      },
-      "comingSoon": {
-        "path": "/interactive",
-        "content": [
-          "Interactive attack simulations",
-          "Live vulnerable app playground",
-          "Defensive configuration challenges"
+        "visualsRequired": [
+          "origin isolation diagram",
+          "cookie scope visualization",
+          "trust boundary flow"
         ]
       },
-      "about": {
-        "path": "/about",
-        "content": [
-          "educational purpose",
-          "responsible security learning disclaimer",
-          "open-source intent"
+      {
+        "name": "CORS",
+        "path": "/cors",
+        "stepNumber": 2,
+        "covers": [
+          "same-origin vs cross-origin",
+          "preflight requests",
+          "CORS headers"
+        ],
+        "visualsRequired": [
+          "OPTIONS request flow",
+          "browser enforcement boundary",
+          "header negotiation diagram"
+        ]
+      },
+      {
+        "name": "XSS",
+        "path": "/xss",
+        "stepNumber": 3,
+        "covers": [
+          "Reflected XSS",
+          "Stored XSS",
+          "DOM-based XSS",
+          "output encoding vs input validation"
+        ],
+        "visualsRequired": [
+          "request-response injection flow",
+          "DOM mutation animation",
+          "script execution timeline"
+        ]
+      },
+      {
+        "name": "CSRF",
+        "path": "/csrf",
+        "stepNumber": 4,
+        "covers": [
+          "cookie attachment behavior",
+          "forged requests",
+          "CSRF tokens",
+          "SameSite cookies"
+        ],
+        "visualsRequired": [
+          "attacker-to-victim flow",
+          "token validation sequence",
+          "SameSite decision tree"
+        ]
+      },
+      {
+        "name": "CSP",
+        "path": "/csp",
+        "stepNumber": 5,
+        "covers": [
+          "script-src and style-src",
+          "inline script blocking",
+          "nonce and hash-based policies"
+        ],
+        "visualsRequired": [
+          "resource allow/block decision tree",
+          "policy directive breakdown",
+          "nonce lifecycle visualization"
         ]
       }
-    },
-    "visualElements": {
-      "mustInclude": [
-        "attack flow diagrams",
-        "browser decision timelines",
-        "request/response sequence visualizations",
-        "before/after security comparisons"
-      ],
-      "optional": [
-        "animated arrows",
-        "highlighted trust boundaries",
-        "step-by-step overlays"
+    ],
+    "exercises": {
+      "path": "/exercises",
+      "stepNumber": 6,
+      "type": "visual-and-conceptual",
+      "examples": [
+        "Identify vulnerabilities in a flow diagram",
+        "Predict browser behavior",
+        "Complete a CSP policy visually",
+        "Trace cookie behavior in CSRF scenarios"
       ]
     },
-    "components": {
-      "Navbar": ["links", "themeToggle"],
-      "TopicCard": ["title", "summary", "statusBadge"],
-      "FlowDiagram": ["nodes", "edges", "stepControl"],
-      "SecurityBadge": ["riskLevel"],
-      "ComingSoonBanner": ["message"]
+    "simulations": {
+      "path": "/simulations",
+      "stepNumber": 7,
+      "description": "Safe, frontend-only simulations that visually demonstrate attack and defense flows without executing real exploits."
     },
-    "accessibility": {
-      "keyboardNavigation": true,
-      "ariaLabels": true,
-      "prefersReducedMotion": true
-    },
-    "contentTone": {
-      "style": "clear, technical, beginner-friendly",
-      "avoid": [
-        "fear-based language",
-        "real exploit instructions",
-        "production attack guidance"
+    "about": {
+      "path": "/about",
+      "content": [
+        "educational purpose",
+        "responsible security disclaimer",
+        "open-source intent"
       ]
-    },
-    "deliverables": {
-      "fullyWorkingFrontend": true,
-      "learningMapComplete": true,
-      "topicPagesComplete": true,
-      "interactiveModulesPlaceholder": true,
-      "readme": {
-        "mustInclude": [
-          "project overview",
-          "learning goals",
-          "future roadmap"
-        ]
-      }
-    },
-    "finalInstruction": "Focus on clarity, visuals, and conceptual understanding. This site is educational, not an exploitation tool. Build strong foundations now so interactive labs can be added later without redesigning the site."
-  }
-  
+    }
+  },
+  "visualizationRules": {
+    "mandatory": "Every concept must include a visual explanation",
+    "allowed": [
+      "animations",
+      "timelines",
+      "step playback controls",
+      "hover tooltips",
+      "interactive diagrams"
+    ],
+    "performance": "Optimize visuals using SVG/Canvas; avoid heavy assets"
+  },
+  "components": {
+    "LearningPathNavigator": ["steps", "progressIndicator"],
+    "TopicLayout": ["definition", "example", "visualization"],
+    "FlowDiagram": ["nodes", "edges", "stepControl"],
+    "ProgressTracker": ["completedSteps", "currentStep"]
+  },
+  "accessibility": {
+    "keyboardNavigation": true,
+    "ariaLabels": true,
+    "prefersReducedMotion": true,
+    "textAlternativesForVisuals": true
+  },
+  "contentTone": {
+    "style": "clear, calm, beginner-friendly",
+    "avoid": [
+      "fear-based language",
+      "real-world exploit instructions",
+      "production attack walkthroughs"
+    ]
+  },
+  "deliverables": {
+    "completeFrontendApp": true,
+    "allTopicsCovered": true,
+    "learningPathFunctional": true,
+    "visualizationsEverywhere": true,
+    "noPlaceholders": true
+  },
+  "finalInstruction": "Build a premium, smooth, tutorial-first visual learning site. Focus on helping newcomers truly understand web security concepts through guided explanations and mandatory visualizations. Use full creative freedom for design, motion, and layout while remaining frontend-only and educational."
+}
